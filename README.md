@@ -1,1 +1,131 @@
-# FileCodeFinder-Release
+# FileCodeFinder
+
+Ứng dụng Windows giúp gom mã file từ nhiều ổ đĩa, tìm file, phát hiện file trùng và xóa các bản dư.
+
+"Mã file" là cụm chữ và số trong tên file, ví dụ `ABC-123`. Phần chữ `ABC` là mã, phần `123` là số.
+
+**Tải bản mới nhất:** [github.com/kienkmaster/FileCodeFinder-Release/releases/latest](https://github.com/kienkmaster/FileCodeFinder-Release/releases/latest)
+
+> **English:** FileCodeFinder is a portable Windows app (Vietnamese interface) that collects file codes across drives, finds files through [Everything](https://www.voidtools.com/), detects duplicates and removes the extra copies. Free for noncommercial use; see [LICENSE](LICENSE).
+
+## Mục lục
+
+- [Tính năng](#tính-năng)
+- [Yêu cầu hệ thống](#yêu-cầu-hệ-thống)
+- [Tải về và chạy](#tải-về-và-chạy)
+- [Kiểm tra file tải về](#kiểm-tra-file-tải-về)
+- [Cách dùng](#cách-dùng)
+- [Everything đi kèm hoạt động thế nào](#everything-đi-kèm-hoạt-động-thế-nào)
+- [An toàn khi xóa](#an-toàn-khi-xóa)
+- [Dữ liệu được lưu ở đâu](#dữ-liệu-được-lưu-ở-đâu)
+- [Thành phần bên thứ ba](#thành-phần-bên-thứ-ba)
+- [Giấy phép](#giấy-phép)
+
+## Tính năng
+
+- **Gom mã từ nhiều nguồn:** kéo-thả thư mục, hoặc chọn ổ trong máy, ổ mạng và thư mục UNC. Mã trùng được gộp lại một lần.
+- **Tìm theo mã:** chọn một hoặc nhiều mã để tìm mọi file mang mã đó.
+- **Tìm gần đúng theo câu chữ:** gõ đại khái, sai chính tả, đảo thứ tự, có dấu hoặc không dấu đều được.
+- **Lọc loại file:** phim, ảnh và các loại khác.
+- **Tìm file trùng:** các bản trùng nằm cạnh nhau, độ trùng hiện bằng thanh màu. Có thể thu hẹp phạm vi bằng các tag.
+- **Xóa bản dư:** chọn nhanh các bản trùng 100%, luôn có bước xác nhận.
+- Giao diện sáng và tối theo cài đặt của Windows.
+
+## Yêu cầu hệ thống
+
+| Hạng mục | Yêu cầu |
+| --- | --- |
+| Hệ điều hành | Windows 11 64 bit. Chưa kiểm tra trên Windows 10 |
+| .NET | Không cần cài, đã đóng gói sẵn |
+| Everything | Không cần cài, đã có bản portable đi kèm |
+| Quyền quản trị | Không cần |
+
+## Tải về và chạy
+
+1. Tải `FileCodeFinder_v<phiên bản>.zip` ở [trang phát hành](https://github.com/kienkmaster/FileCodeFinder-Release/releases/latest).
+2. Giải nén **toàn bộ** vào một thư mục cho phép ghi, ví dụ `D:\Tools\FileCodeFinder`. Không đặt trong `C:\Program Files`.
+3. Chạy `FileCodeFinder.exe`.
+
+```text
+FileCodeFinder/
+├── FileCodeFinder.exe
+├── LICENSE
+├── THIRD-PARTY-NOTICES.txt
+└── Everything/
+    ├── Everything.exe
+    ├── Everything.lng
+    └── License.txt
+```
+
+Lần đầu chạy, Windows SmartScreen có thể cảnh báo vì file chưa có chữ ký số. Nếu đã đối chiếu mã SHA-256 ở bước dưới, bấm **More info** rồi **Run anyway**.
+
+Nâng cấp: đóng ứng dụng rồi giải nén bản mới đè lên thư mục cũ.
+
+## Kiểm tra file tải về
+
+Mỗi bản phát hành có file `.sha256` đi kèm. Mở PowerShell tại thư mục chứa file ZIP và chạy:
+
+```powershell
+Get-FileHash -Algorithm SHA256 .\FileCodeFinder_v*.zip
+```
+
+So kết quả với nội dung file `.sha256`, không phân biệt chữ hoa và chữ thường. Nếu hai chuỗi khác nhau, đừng chạy file đó mà hãy tải lại.
+
+## Cách dùng
+
+1. **Chọn nơi tìm.** Bấm **Toàn hệ thống** để chọn ổ, hoặc kéo-thả thư mục vào cửa sổ. Khi đã chọn ổ, ứng dụng chỉ tìm trong các ổ đó.
+2. **Tìm file.** Tick mã ở cột trái rồi bấm **Tìm file**, hoặc gõ câu chữ vào ô tìm phía trên bảng kết quả. Tìm theo câu chữ không cần có mã.
+3. **Bấm Tìm file trùng.** Rê chuột vào thanh màu để xem lý do.
+4. **Chọn file cần xóa.** Tick từng file, hoặc bấm **Chọn bản dư 100%** để mỗi nhóm giữ lại một bản. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
+5. **Bấm Xóa vĩnh viễn**, kiểm tra danh sách rồi xác nhận.
+
+Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `Ctrl+C` sao chép đường dẫn.
+
+## Everything đi kèm hoạt động thế nào
+
+- Máy đã cài Everything thì ứng dụng dùng bản đó. Bản đi kèm chỉ chạy khi máy chưa có, và tự tắt khi đóng ứng dụng.
+- Lần đầu cần chờ lập chỉ mục mọi ổ trong máy, có thể mất vài phút. Các lần sau nhanh hơn nhiều.
+- Ổ mạng, ổ USB và thư mục UNC được tự thêm vào chỉ mục khi bạn chọn chúng.
+- Nếu dùng Everything đã cài, ổ mạng phải được thêm trước tại *Everything > Tools > Options > Indexes > Folders*.
+
+## An toàn khi xóa
+
+> **File đã xóa không vào Thùng rác và không khôi phục được từ đó.** Hãy sao lưu dữ liệu quan trọng và xem lại danh sách trước khi xác nhận.
+
+- Nút xóa bị khóa khi một nhóm sẽ không còn bản nào, cho tới khi bạn xác nhận riêng.
+- Không xóa file chỉ đọc, hoặc file đã thay đổi sau khi so trùng.
+- Không đưa file trong thư mục cài Windows vào kết quả tìm.
+- Mặc định so 16 đoạn mẫu của mỗi file. Bật **So toàn bộ nội dung** khi cần chính xác tuyệt đối.
+
+## Dữ liệu được lưu ở đâu
+
+- Ứng dụng không kết nối Internet và không thu thập dữ liệu. Khi chọn ổ mạng, ứng dụng chỉ truy cập máy chủ file trong mạng của bạn.
+- Nếu ứng dụng bị lỗi và đóng đột ngột, Windows có thể gửi báo cáo lỗi cho Microsoft theo cài đặt quyền riêng tư của máy.
+- Bản Everything đi kèm lưu cấu hình và chỉ mục trong thư mục `Everything` cạnh ứng dụng.
+- Khi chạy, .NET giải nén các file cần thiết vào `%TEMP%\.net\FileCodeFinder`.
+
+Để gỡ bỏ, đóng ứng dụng rồi xóa thư mục đã giải nén và thư mục tạm ở trên.
+
+## Thành phần bên thứ ba
+
+| Thành phần | Chủ sở hữu | Giấy phép |
+| --- | --- | --- |
+| [Everything](https://www.voidtools.com/) 1.4.1.1032 | David Carpenter / voidtools | Kiểu MIT, kèm thông báo của PCRE |
+| .NET 11 runtime và WPF | .NET Foundation and Contributors, Microsoft | MIT; một số file theo .NET Library License và Windows SDK License |
+
+Các thành phần này được phân phối nguyên bản, không sửa đổi. Nguyên văn giấy phép nằm trong [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) và trong gói tải về.
+
+FileCodeFinder là dự án độc lập, không liên kết với và không được chứng thực bởi voidtools hay Microsoft. Các tên và nhãn hiệu thuộc về chủ sở hữu tương ứng.
+
+## Giấy phép
+
+© 2026 Kmaster Kien Nguyen. Bảo lưu mọi quyền.
+
+| Được phép | Không được phép khi chưa có văn bản đồng ý |
+| --- | --- |
+| Dùng miễn phí ngoài mục đích thương mại | Bán, cho thuê hoặc dùng cho mục đích thương mại |
+| Chia sẻ miễn phí nguyên vẹn gói phát hành | Sửa đổi, dịch ngược hoặc tạo sản phẩm phái sinh |
+
+Các giới hạn này không áp dụng cho Everything và .NET, vốn theo giấy phép riêng. Khi dùng hoặc chia sẻ ứng dụng, bạn cũng đồng ý với các điều khoản đó. Phần mềm được cung cấp "nguyên trạng", không kèm bảo đảm. Nội dung đầy đủ nằm trong [LICENSE](LICENSE).
+
+Repository này chỉ chứa bản phát hành, không chứa mã nguồn. Góp ý và báo lỗi tại [Issues](https://github.com/kienkmaster/FileCodeFinder-Release/issues).

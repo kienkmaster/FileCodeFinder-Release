@@ -1,0 +1,10 @@
+# Cố định giấy phép để kiểm tra SHA-256 trong ZIP không phụ thuộc core.autocrlf.
+LICENSE text eol=lf
+THIRD-PARTY-NOTICES.txt text eol=lf
+
+# ZIP được giữ nguyên byte; các metadata release dùng LF thống nhất.
+*.zip binary
+*.sha256 text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yml text eol=lf

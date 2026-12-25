@@ -1,0 +1,170 @@
+FileCodeFinder License
+
+Copyright (c) 2026 Kmaster Kien Nguyen. All rights reserved.
+
+The English text is the governing version. A Vietnamese translation follows
+for reference (bản dịch tiếng Việt nằm ở cuối file).
+
+1. DEFINITIONS
+
+"Software" means FileCodeFinder, including its source code, executable files
+and documentation, but excluding Third-Party Components.
+
+"Third-Party Components" means software owned by others that is distributed
+with or used by the Software, as listed in THIRD-PARTY-NOTICES.txt. They
+currently include Everything by voidtools and the .NET runtime.
+
+"Commercial Purpose" means any use primarily intended for or directed toward
+commercial advantage or monetary compensation.
+
+2. PERMISSIONS
+
+Subject to this License, you may, free of charge:
+
+  a. install and run unmodified copies of the Software for purposes other
+     than a Commercial Purpose;
+  b. share complete, unmodified copies of an official release package free of
+     charge, provided that this License and THIRD-PARTY-NOTICES.txt remain
+     included; and
+  c. if the copyright holder has given you access to the source code, read it
+     for reference.
+
+3. RESTRICTIONS
+
+Without prior written permission from the copyright holder, you may not:
+
+  a. modify, adapt or translate the Software, or create or distribute
+     derivative works based on its source code or executable files;
+  b. sell, rent, lease, sublicense or otherwise use the Software for a
+     Commercial Purpose, including bundling it with a paid product or service;
+  c. publish or redistribute the source code, in whole or in part;
+  d. reverse engineer, decompile or disassemble the Software, except to the
+     extent that applicable law or the license of a Third-Party Component
+     permits it despite this restriction; or
+  e. remove or alter any copyright, license or attribution notice.
+
+4. THIRD-PARTY COMPONENTS
+
+Third-Party Components are licensed to you by their respective owners under
+their own terms, reproduced in THIRD-PARTY-NOTICES.txt. Nothing in this
+License limits the rights those terms grant you, and Sections 2 and 3 do not
+apply to Third-Party Components.
+
+Some Microsoft files embedded in the Software are not open source. They are
+licensed under the Microsoft .NET Library License or the Windows SDK License,
+as identified in THIRD-PARTY-NOTICES.txt. By installing, running or sharing
+the Software, you agree to comply with those terms for these files.
+
+Everything is a separate program developed by voidtools. The Software
+communicates with it but does not modify it. The Software is not affiliated
+with, sponsored by or endorsed by voidtools or Microsoft Corporation.
+
+5. FILE DELETION
+
+The Software can permanently delete files without using the Recycle Bin. You
+are responsible for reviewing every selection before confirming a deletion
+and for keeping backups of your data.
+
+6. NO WARRANTY AND LIMITATION OF LIABILITY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. TO THE MAXIMUM EXTENT
+PERMITTED BY LAW, IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+CLAIM, LOSS OF DATA, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+7. TERMINATION
+
+Your rights under this License end automatically if you breach it. You must
+then stop using the Software and delete your copies of it. Sections 3 to 8
+survive termination.
+
+8. RESERVED RIGHTS
+
+All rights not expressly granted are reserved. Requests for permission may be
+submitted at https://github.com/kienkmaster/FileCodeFinder-Release/issues
+
+
+------------------------------------------------------------------------------
+BẢN DỊCH TIẾNG VIỆT (để tham khảo, bản tiếng Anh có giá trị áp dụng)
+------------------------------------------------------------------------------
+
+Giấy phép FileCodeFinder
+
+Bản quyền (c) 2026 Kmaster Kien Nguyen. Bảo lưu mọi quyền.
+
+1. ĐỊNH NGHĨA
+
+"Phần mềm" là FileCodeFinder, gồm mã nguồn, file chạy và tài liệu, không gồm
+Thành phần bên thứ ba.
+
+"Thành phần bên thứ ba" là phần mềm thuộc sở hữu của người khác, được phân
+phối cùng hoặc được Phần mềm sử dụng, liệt kê trong THIRD-PARTY-NOTICES.txt.
+Hiện gồm Everything của voidtools và .NET runtime.
+
+"Mục đích thương mại" là việc sử dụng chủ yếu nhằm tạo lợi thế kinh doanh hoặc
+thu tiền.
+
+2. QUYỀN ĐƯỢC CẤP
+
+Theo Giấy phép này, bạn được miễn phí:
+
+  a. cài đặt và chạy bản sao chưa sửa đổi của Phần mềm, ngoài Mục đích thương
+     mại;
+  b. chia sẻ miễn phí nguyên vẹn gói phát hành chính thức, với điều kiện vẫn
+     kèm Giấy phép này và THIRD-PARTY-NOTICES.txt; và
+  c. đọc mã nguồn để tham khảo, nếu được người giữ bản quyền cho phép truy cập.
+
+3. GIỚI HẠN
+
+Nếu không có văn bản cho phép trước của người giữ bản quyền, bạn không được:
+
+  a. sửa đổi, chuyển thể, dịch Phần mềm, hoặc tạo hay phân phối sản phẩm phái
+     sinh từ mã nguồn hoặc file chạy;
+  b. bán, cho thuê, cấp phép lại hoặc dùng Phần mềm cho Mục đích thương mại,
+     kể cả đóng gói cùng sản phẩm hoặc dịch vụ có thu tiền;
+  c. công bố hoặc phân phối lại một phần hay toàn bộ mã nguồn;
+  d. dịch ngược, giải biên dịch hoặc phân rã Phần mềm, trừ khi pháp luật hoặc
+     giấy phép của Thành phần bên thứ ba vẫn cho phép; hoặc
+  e. gỡ bỏ hay thay đổi thông báo bản quyền, giấy phép hoặc ghi công.
+
+4. THÀNH PHẦN BÊN THỨ BA
+
+Thành phần bên thứ ba do chủ sở hữu của chúng cấp phép cho bạn theo điều khoản
+riêng, được in lại trong THIRD-PARTY-NOTICES.txt. Giấy phép này không giới hạn
+các quyền mà những điều khoản đó cấp cho bạn; Mục 2 và Mục 3 không áp dụng cho
+Thành phần bên thứ ba.
+
+Một số file của Microsoft nằm trong Phần mềm không phải mã nguồn mở. Chúng
+theo Microsoft .NET Library License hoặc Windows SDK License, như nêu trong
+THIRD-PARTY-NOTICES.txt. Khi cài đặt, chạy hoặc chia sẻ Phần mềm, bạn đồng ý
+tuân thủ các điều khoản đó đối với những file này.
+
+Everything là chương trình riêng do voidtools phát triển. Phần mềm giao tiếp
+với Everything nhưng không sửa đổi nó. Phần mềm không liên kết với, không được
+tài trợ hoặc chứng thực bởi voidtools hay Microsoft Corporation.
+
+5. XÓA FILE
+
+Phần mềm có thể xóa vĩnh viễn file mà không qua Thùng rác. Bạn có trách nhiệm
+kiểm tra lựa chọn trước khi xác nhận xóa và tự sao lưu dữ liệu của mình.
+
+6. KHÔNG BẢO ĐẢM VÀ GIỚI HẠN TRÁCH NHIỆM
+
+Phần mềm được cung cấp "nguyên trạng", không kèm bảo đảm nào, dù rõ ràng hay
+ngầm định. Trong phạm vi tối đa pháp luật cho phép, người giữ bản quyền không
+chịu trách nhiệm về khiếu nại, mất dữ liệu, thiệt hại hoặc nghĩa vụ phát sinh
+từ Phần mềm hoặc việc sử dụng Phần mềm.
+
+7. CHẤM DỨT
+
+Quyền của bạn tự động chấm dứt nếu bạn vi phạm Giấy phép này. Khi đó bạn phải
+ngừng sử dụng và xóa các bản sao của Phần mềm. Mục 3 đến Mục 8 vẫn có hiệu lực
+sau khi chấm dứt.
+
+8. QUYỀN ĐƯỢC BẢO LƯU
+
+Mọi quyền không được cấp rõ ràng đều được bảo lưu. Đề nghị xin phép gửi tại
+https://github.com/kienkmaster/FileCodeFinder-Release/issues

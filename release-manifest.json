@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "version": "1.0.0.1",
+  "tag": "v1.0.0.1",
+  "prerelease": false,
+  "assetPath": "Releases/v1.0.0.1/FileCodeFinder_v1.0.0.1.zip",
+  "assetSize": 60414602,
+  "assetSha256": "20cbacce3a6fe49c7d8d6dbc583c260eb723cdf35543f0935f5dc953c24def62",
+  "checksumPath": "Releases/v1.0.0.1/FileCodeFinder_v1.0.0.1.zip.sha256",
+  "everythingVersion": "1.4.1.1032",
+  "everythingSha256": "f191f756996a14a11e5445fa7103d302efd510cf2fbf920e6c0c8ed51d512e36"
+}
