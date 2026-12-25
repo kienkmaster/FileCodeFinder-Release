@@ -28,7 +28,7 @@
 - **Tìm gần đúng theo câu chữ:** gõ đại khái, sai chính tả, đảo thứ tự, có dấu hoặc không dấu đều được.
 - **Lọc loại file:** phim, ảnh và các loại khác.
 - **Tìm file trùng:** các bản trùng nằm cạnh nhau, độ trùng hiện bằng thanh màu. Có thể thu hẹp phạm vi bằng các tag.
-- **Xóa bản dư:** chọn nhanh các bản trùng 100%, luôn có bước xác nhận.
+- **Xóa bản dư:** đánh dấu nhanh các file trùng và giữ lại file đầu tiên của mỗi nhóm, luôn có bước xác nhận.
 - Giao diện sáng và tối theo cài đặt của Windows.
 
 ## Yêu cầu hệ thống
@@ -76,7 +76,7 @@ So kết quả với nội dung file `.sha256`, không phân biệt chữ hoa v�
 1. **Chọn nơi tìm.** Bấm **Toàn hệ thống** để chọn ổ, hoặc kéo-thả thư mục vào cửa sổ. Khi đã chọn ổ, ứng dụng chỉ tìm trong các ổ đó.
 2. **Tìm file.** Tick mã ở cột trái rồi bấm **Tìm file**, hoặc gõ câu chữ vào ô tìm phía trên bảng kết quả. Tìm theo câu chữ không cần có mã.
 3. **Bấm Tìm file trùng.** Rê chuột vào thanh màu để xem lý do.
-4. **Chọn file cần xóa.** Tick từng file, hoặc bấm **Chọn bản dư 100%** để mỗi nhóm giữ lại một bản. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
+4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm và chọn mọi file trùng với nó, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
 5. **Bấm Xóa vĩnh viễn**, kiểm tra danh sách rồi xác nhận.
 
 Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `Ctrl+C` sao chép đường dẫn.
