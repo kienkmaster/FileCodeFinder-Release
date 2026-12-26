@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "1.0.0.6",
-  "tag": "v1.0.0.6",
+  "version": "1.0.0.7",
+  "tag": "v1.0.0.7",
   "prerelease": false,
-  "assetPath": "Releases/v1.0.0.6/FileCodeFinder_v1.0.0.6.zip",
-  "assetSize": 60191824,
-  "assetSha256": "61947f4e57e1b3de4944a9c0a22422fbc00f6b751b441666c5665984015c7a79",
-  "checksumPath": "Releases/v1.0.0.6/FileCodeFinder_v1.0.0.6.zip.sha256",
+  "assetPath": "Releases/v1.0.0.7/FileCodeFinder_v1.0.0.7.zip",
+  "assetSize": 60193939,
+  "assetSha256": "7802d4b157e25ea94042ebf8c661ccb99ab5edb35b60755d2e856f32acd179e9",
+  "checksumPath": "Releases/v1.0.0.7/FileCodeFinder_v1.0.0.7.zip.sha256",
   "everythingVersion": "1.4.1.1032",
   "everythingSha256": "f191f756996a14a11e5445fa7103d302efd510cf2fbf920e6c0c8ed51d512e36"
 }

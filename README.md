@@ -29,7 +29,7 @@
 - **Lọc loại file:** phim, ảnh và các loại khác.
 - **Tìm file trùng:** các bản trùng nằm cạnh nhau, độ trùng hiện bằng thanh màu. Lọc bảng theo độ trùng từ 10% tới 100%, thu hẹp phạm vi bằng các tag.
 - **Tìm trùng tự do:** chọn ổ rồi bấm tìm trùng ngay để so mọi phim và ảnh trong các ổ đó, không cần chọn mã hay gõ chữ.
-- **Xóa bản dư:** đánh dấu nhanh các file trùng theo mức độ trùng bạn chọn và giữ lại file đầu tiên của mỗi nhóm. Luôn có bước xác nhận, và nội dung được đối chiếu kỹ trước khi xóa.
+- **Xóa bản dư:** đánh dấu nhanh các file trùng theo mức độ trùng bạn chọn và giữ lại file có tên gốc, thay vì bản có hậu tố như `(1)`, `_1` hoặc `- Copy`. Luôn có bước xác nhận, và nội dung được đối chiếu kỹ trước khi xóa.
 - **Nhanh trên ổ cứng và NAS:** chỉ đọc phần cần thiết của mỗi file, nhớ kết quả để lần sau gần như không phải đọc lại.
 - Giao diện sáng và tối theo cài đặt của Windows.
 
@@ -78,7 +78,7 @@ So kết quả với nội dung file `.sha256`, không phân biệt chữ hoa v�
 1. **Chọn nơi tìm.** Bấm **Toàn hệ thống** để chọn ổ, hoặc kéo-thả thư mục vào cửa sổ. Khi đã chọn ổ, ứng dụng chỉ tìm trong các ổ đó.
 2. **Tìm file.** Tick mã ở cột trái rồi bấm **Tìm file**, hoặc gõ câu chữ vào ô tìm phía trên bảng kết quả. Tìm theo câu chữ không cần có mã.
 3. **Bấm Tìm file trùng.** Bảng chỉ hiện file đạt mức ở ô **Độ trùng** cạnh nút này. Rê chuột vào thanh màu để xem lý do. Nếu đã chọn ổ, có thể bỏ qua bước 2 và bấm ngay để tìm tự do.
-4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm và chọn các file trùng với nó từ mức **Độ trùng** bên phải nút đó trở lên, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
+4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm, ưu tiên file có tên gốc, và chọn các file trùng với nó từ mức **Độ trùng** bên phải nút đó trở lên, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
 5. **Bấm Xóa vĩnh viễn**, kiểm tra danh sách rồi xác nhận.
 
 Hai ô **Độ trùng** có các mức từ 10% tới 100%, luôn là 100% khi mở ứng dụng.
@@ -89,6 +89,16 @@ Hai ô **Độ trùng** có các mức từ 10% tới 100%, luôn là 100% khi m
 | Cạnh **Đánh dấu trùng** | Mức thấp nhất để một file bị chọn xóa |
 
 Mức càng thấp càng dễ chọn nhầm; dưới 50% có thể gồm cả các phần khác nhau của một bộ như `CD1` và `CD2`.
+
+Cả hai nút chọn nhanh giữ file đứng đầu nhóm, và file có tên gốc được xếp trước các bản sao của nó:
+
+| Tên trong nhóm | File được giữ | Lý do |
+| --- | --- | --- |
+| `a (1).avi`, `a.avi` | `a.avi` | `(1)`, `- Copy`, `Copy of` luôn là dấu hiệu bản sao |
+| `b_1.avi`, `b.avi` | `b.avi` | `_1`, `-1`, `[1]`, `b1` là bản sao khi nhóm có file `b` |
+| `c_10.avi`, `c_2.avi` | `c_2.avi` | Không còn file `c`, số nhỏ hơn được tạo trước |
+
+Tên không cho biết bản nào là gốc thì ứng dụng giữ file có độ trùng cao hơn, rồi tới thứ tự đường dẫn. Muốn giữ file khác, bấm chuột phải vào file đó và chọn **Giữ file này, chọn các bản còn lại trong nhóm**.
 
 **Tìm tự do** bật khi tag `tự do` hiện dưới ô tìm. Chế độ này không so nhóm **File khác**, vì nhiều file của chương trình giống hệt nhau nhưng không được xóa. Ảnh chỉ được coi là trùng khi nội dung giống hệt. Chân cửa sổ hiện bước đang làm, số file đã xong và phần trăm. Có thể dừng bất cứ lúc nào, lần tìm sau sẽ chạy tiếp từ chỗ dở.
 
