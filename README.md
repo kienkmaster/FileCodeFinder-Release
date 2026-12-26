@@ -75,22 +75,48 @@ So kết quả với nội dung file `.sha256`, không phân biệt chữ hoa v�
 
 ## Cách dùng
 
-1. **Chọn nơi tìm.** Bấm **Toàn hệ thống** để chọn ổ, hoặc kéo-thả thư mục vào cửa sổ. Khi đã chọn ổ, ứng dụng chỉ tìm trong các ổ đó.
-2. **Tìm file.** Tick mã ở cột trái rồi bấm **Tìm file**, hoặc gõ câu chữ vào ô tìm phía trên bảng kết quả. Tìm theo câu chữ không cần có mã.
-3. **Bấm Tìm file trùng.** Bảng chỉ hiện file đạt mức ở ô **Độ trùng** cạnh nút này. Rê chuột vào thanh màu để xem lý do. Nếu đã chọn ổ, có thể bỏ qua bước 2 và bấm ngay để tìm tự do.
-4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm, ưu tiên file có tên gốc, và chọn các file trùng với nó từ mức **Độ trùng** bên phải nút đó trở lên, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
-5. **Bấm Xóa vĩnh viễn**, kiểm tra danh sách rồi xác nhận.
+Cách nhanh nhất để dọn file trùng: chọn ổ, bấm **Tìm file trùng**, bấm **Đánh dấu trùng**, xem lại rồi xóa. Số trong ảnh ứng với số trong danh sách bên dưới ảnh. Ảnh dùng file mẫu trên ổ `P:`.
 
-Hai ô **Độ trùng** có các mức từ 10% tới 100%, luôn là 100% khi mở ứng dụng.
+- [Bước 1: Chọn ổ và tìm file trùng](#bước-1-chọn-ổ-và-tìm-file-trùng)
+- [Bước 2: Đọc kết quả](#bước-2-đọc-kết-quả)
+- [Bước 3: Đánh dấu bản dư](#bước-3-đánh-dấu-bản-dư)
+- [Bước 4: Xác nhận xóa](#bước-4-xác-nhận-xóa)
+- [Chỉ tìm trùng theo từ khóa hoặc mã](#chỉ-tìm-trùng-theo-từ-khóa-hoặc-mã)
+- [Xem cả file gần giống](#xem-cả-file-gần-giống)
 
-| Ô Độ trùng | Tác dụng |
-| --- | --- |
-| Cạnh **Tìm file trùng** | Lọc bảng kết quả. File nghi trùng thấp hơn mức này bị ẩn và không bao giờ bị chọn xóa. Đổi mức thì bảng lọc lại ngay, không phải tìm lại |
-| Cạnh **Đánh dấu trùng** | Mức thấp nhất để một file bị chọn xóa |
+### Bước 1: Chọn ổ và tìm file trùng
 
-Mức càng thấp càng dễ chọn nhầm; dưới 50% có thể gồm cả các phần khác nhau của một bộ như `CD1` và `CD2`.
+![Cửa sổ ứng dụng với bốn vị trí: nút Toàn hệ thống, ổ đã nạp, tag tự do và nút Tìm file trùng](docs/images/1-chon-o.png)
 
-Cả hai nút chọn nhanh giữ file đứng đầu nhóm, và file có tên gốc được xếp trước các bản sao của nó:
+1. Bấm **Toàn hệ thống**, tick các ổ cần tìm rồi bấm **Nạp**. Cũng có thể kéo cả ổ thả vào khung phía trên.
+2. Ổ đã nạp hiện ở đây. Ứng dụng chỉ tìm trong các ổ này.
+3. Tag `tự do` cho biết sẽ so mọi file trong ổ đã chọn, không cần chọn mã hay gõ chữ.
+4. Bấm **Tìm file trùng**. Không cần chờ quét xong ổ.
+
+Chân cửa sổ hiện bước đang làm và phần trăm. Có thể dừng bất cứ lúc nào, lần tìm sau sẽ chạy tiếp từ chỗ dở. Mặc định ứng dụng chỉ tìm phim; muốn tìm cả ảnh, bấm nút lọc **Phim** ở góc trên khung **Nguồn** để bật thêm.
+
+### Bước 2: Đọc kết quả
+
+![Bảng kết quả với bốn vị trí: dòng tóm tắt, ô Độ trùng cạnh nút Tìm file trùng, một nhóm trùng và thanh độ trùng](docs/images/2-doc-ket-qua.png)
+
+1. Tóm tắt số nhóm, số file trùng và số file đang bị ẩn.
+2. Ô **Độ trùng** này lọc bảng. Mặc định là 100%, tức chỉ hiện file có nội dung giống hệt.
+3. Các bản trùng của cùng một file nằm liền nhau thành một nhóm. File có tên gốc đứng đầu nhóm.
+4. Độ trùng của từng file. Rê chuột vào thanh màu để xem lý do và file được đối chiếu.
+
+### Bước 3: Đánh dấu bản dư
+
+![Bảng kết quả sau khi đánh dấu với năm vị trí: nút Đánh dấu trùng, ô Độ trùng bên phải nút, dòng được giữ, dòng sẽ xóa và nút Xóa vĩnh viễn](docs/images/3-danh-dau.png)
+
+1. Bấm **Đánh dấu trùng** để chọn nhanh các bản dư. Bước này chưa xóa gì.
+2. Ô **Độ trùng** này là mức thấp nhất để một file bị chọn. Nên giữ ở 100%.
+3. Dòng in đậm, không tick là file được giữ lại.
+4. Dòng nền hồng, có tick là file sẽ bị xóa. Bấm vào ô tick để đổi ý.
+5. Xem lại xong thì bấm **Xóa vĩnh viễn**. Nút hiện sẵn số file và dung lượng sẽ giải phóng.
+
+**Chọn bản dư 100%** chỉ chọn file có nội dung giống hệt, không phụ thuộc ô **Độ trùng**. **Bỏ chọn** xóa mọi dấu tick.
+
+#### File nào được giữ lại
 
 | Tên trong nhóm | File được giữ | Lý do |
 | --- | --- | --- |
@@ -100,9 +126,40 @@ Cả hai nút chọn nhanh giữ file đứng đầu nhóm, và file có tên g�
 
 Tên không cho biết bản nào là gốc thì ứng dụng giữ file có độ trùng cao hơn, rồi tới thứ tự đường dẫn. Muốn giữ file khác, bấm chuột phải vào file đó và chọn **Giữ file này, chọn các bản còn lại trong nhóm**.
 
-**Tìm tự do** bật khi tag `tự do` hiện dưới ô tìm. Chế độ này không so nhóm **File khác**, vì nhiều file của chương trình giống hệt nhau nhưng không được xóa. Ảnh chỉ được coi là trùng khi nội dung giống hệt. Chân cửa sổ hiện bước đang làm, số file đã xong và phần trăm. Có thể dừng bất cứ lúc nào, lần tìm sau sẽ chạy tiếp từ chỗ dở.
+### Bước 4: Xác nhận xóa
 
-Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `Ctrl+C` sao chép đường dẫn.
+<img src="docs/images/4-xac-nhan-xoa.png" width="620" alt="Hộp xác nhận với ba vị trí: danh sách file sẽ xóa, nút Xóa vĩnh viễn và nút Hủy">
+
+1. Kiểm tra lại danh sách file sẽ bị xóa.
+2. Bấm **Xóa vĩnh viễn** để xóa. File không vào Thùng rác.
+3. Bấm **Hủy** nếu chưa chắc chắn. Không file nào bị xóa.
+
+### Chỉ tìm trùng theo từ khóa hoặc mã
+
+![Tìm trùng theo từ khóa với ba vị trí: ô tìm theo câu chữ, các tag từ khóa và nút Tìm file trùng](docs/images/6-tim-theo-tu-khoa.png)
+
+1. Gõ từ khóa vào ô tìm, có dấu hoặc không dấu, sai chính tả vẫn tìm được. Ví dụ `da lat` tìm ra `Du lịch Đà Lạt`.
+2. Mỗi từ thành một tag. Bấm vào tag để bỏ từ đó, bấm lần nữa để thêm lại.
+3. Bấm **Tìm file trùng** để chỉ so các file khớp.
+
+Tìm theo mã: tick mã ở khung **Mã file** bên trái, bấm **Tìm file**, rồi bấm **Tìm file trùng**.
+
+### Xem cả file gần giống
+
+![Bảng kết quả ở mức 80% với hai vị trí: ô Độ trùng và nhóm file gần giống](docs/images/5-do-trung-thap.png)
+
+1. Chọn mức thấp hơn ở ô **Độ trùng** cạnh nút **Tìm file trùng**. Bảng lọc lại ngay, không phải tìm lại.
+2. File gần giống hiện thêm với thanh màu vàng hoặc cam, ví dụ cùng một phim ở hai độ phân giải.
+
+- File dưới 100% **chưa được xác nhận là giống nhau**. Mở xem trước khi xóa.
+- File đang bị ẩn không bao giờ bị chọn xóa.
+- Cả hai ô **Độ trùng** có mức từ 10% tới 100% và luôn trở về 100% khi mở lại ứng dụng. Dưới 50% có thể gồm cả các phần khác nhau của một bộ như `CD1` và `CD2`.
+
+### Cần biết thêm
+
+- Tìm tự do không so nhóm **File khác**, vì nhiều file của chương trình giống hệt nhau nhưng không được xóa.
+- Ảnh chỉ được coi là trùng khi nội dung giống hệt.
+- Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `Ctrl+C` sao chép đường dẫn.
 
 ## Everything đi kèm hoạt động thế nào
 
