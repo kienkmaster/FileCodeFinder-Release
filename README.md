@@ -23,12 +23,14 @@
 
 ## Tính năng
 
-- **Gom mã từ nhiều nguồn:** kéo-thả thư mục, hoặc chọn ổ trong máy, ổ mạng và thư mục UNC. Mã trùng được gộp lại một lần.
+- **Gom mã từ nhiều nguồn:** kéo-thả thư mục, hoặc chọn ổ trong máy, ổ mạng và thư mục UNC. Mã trùng được gộp lại một lần. Mỗi ổ đang quét hiện phần trăm và vòng tròn tiến trình.
 - **Tìm theo mã:** chọn một hoặc nhiều mã để tìm mọi file mang mã đó.
 - **Tìm gần đúng theo câu chữ:** gõ đại khái, sai chính tả, đảo thứ tự, có dấu hoặc không dấu đều được.
 - **Lọc loại file:** phim, ảnh và các loại khác.
 - **Tìm file trùng:** các bản trùng nằm cạnh nhau, độ trùng hiện bằng thanh màu. Có thể thu hẹp phạm vi bằng các tag.
-- **Xóa bản dư:** đánh dấu nhanh các file trùng và giữ lại file đầu tiên của mỗi nhóm, luôn có bước xác nhận.
+- **Tìm trùng tự do:** chọn ổ rồi bấm tìm trùng ngay để so mọi phim và ảnh trong các ổ đó, không cần chọn mã hay gõ chữ.
+- **Xóa bản dư:** đánh dấu nhanh các file trùng theo mức độ trùng bạn chọn và giữ lại file đầu tiên của mỗi nhóm. Luôn có bước xác nhận, và nội dung được đối chiếu kỹ trước khi xóa.
+- **Nhanh trên ổ cứng và NAS:** chỉ đọc phần cần thiết của mỗi file, nhớ kết quả để lần sau gần như không phải đọc lại.
 - Giao diện sáng và tối theo cài đặt của Windows.
 
 ## Yêu cầu hệ thống
@@ -75,9 +77,13 @@ So kết quả với nội dung file `.sha256`, không phân biệt chữ hoa v�
 
 1. **Chọn nơi tìm.** Bấm **Toàn hệ thống** để chọn ổ, hoặc kéo-thả thư mục vào cửa sổ. Khi đã chọn ổ, ứng dụng chỉ tìm trong các ổ đó.
 2. **Tìm file.** Tick mã ở cột trái rồi bấm **Tìm file**, hoặc gõ câu chữ vào ô tìm phía trên bảng kết quả. Tìm theo câu chữ không cần có mã.
-3. **Bấm Tìm file trùng.** Rê chuột vào thanh màu để xem lý do.
-4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm và chọn mọi file trùng với nó, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
+3. **Bấm Tìm file trùng.** Rê chuột vào thanh màu để xem lý do. Nếu đã chọn ổ, có thể bỏ qua bước 2 và bấm ngay để tìm tự do.
+4. **Chọn file cần xóa.** Tick từng file, hoặc dùng một trong hai nút chọn nhanh: **Đánh dấu trùng** giữ file đầu tiên của mỗi nhóm và chọn các file trùng với nó từ mức **Độ trùng** bên cạnh trở lên, **Chọn bản dư 100%** chỉ chọn các file có nội dung giống hệt. Khi mọi bản khác đã được tick, dòng còn lại được tô đậm.
 5. **Bấm Xóa vĩnh viễn**, kiểm tra danh sách rồi xác nhận.
+
+Ô **Độ trùng** mặc định là 100%. Mức càng thấp càng dễ chọn nhầm; dưới 50% có thể chọn cả các phần khác nhau của một bộ như `CD1` và `CD2`.
+
+**Tìm tự do** bật khi tag `tự do` hiện dưới ô tìm. Chế độ này không so nhóm **File khác**, vì nhiều file của chương trình giống hệt nhau nhưng không được xóa. Ảnh chỉ được coi là trùng khi nội dung giống hệt. Chân cửa sổ hiện bước đang làm, số file đã xong và phần trăm. Có thể dừng bất cứ lúc nào, lần tìm sau sẽ chạy tiếp từ chỗ dở.
 
 Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `Ctrl+C` sao chép đường dẫn.
 
@@ -95,12 +101,15 @@ Phím tắt trong bảng kết quả: `Space` chọn xóa, `Enter` mở file, `C
 - Nút xóa bị khóa khi một nhóm sẽ không còn bản nào, cho tới khi bạn xác nhận riêng.
 - Không xóa file chỉ đọc, hoặc file đã thay đổi sau khi so trùng.
 - Không đưa file trong thư mục cài Windows vào kết quả tìm.
-- Mặc định so 16 đoạn mẫu của mỗi file. Bật **So toàn bộ nội dung** khi cần chính xác tuyệt đối.
+- Độ trùng dưới 100% nghĩa là nội dung chưa được xác nhận giống nhau. Luôn mở xem các file này trước khi xóa.
+- Lượt tìm chỉ đối chiếu nhanh đoạn đầu và đoạn cuối của file. Trước khi xóa, mỗi file 100% được đối chiếu kỹ 16 đoạn với file được giữ; khác hoặc không đọc được thì không bị xóa.
+- Bật **So toàn bộ nội dung** khi cần chính xác tuyệt đối, ví dụ khi có file tải dở.
 
 ## Dữ liệu được lưu ở đâu
 
 - Ứng dụng không kết nối Internet và không thu thập dữ liệu. Khi chọn ổ mạng, ứng dụng chỉ truy cập máy chủ file trong mạng của bạn.
 - Nếu ứng dụng bị lỗi và đóng đột ngột, Windows có thể gửi báo cáo lỗi cho Microsoft theo cài đặt quyền riêng tư của máy.
+- Kết quả đối chiếu được nhớ trong file `FileCodeFinder.cache` cạnh ứng dụng, gồm đường dẫn, dung lượng, ngày sửa và dấu vân tay của các file đã so. File này không được gửi đi đâu và có thể xóa bất cứ lúc nào.
 - Bản Everything đi kèm lưu cấu hình và chỉ mục trong thư mục `Everything` cạnh ứng dụng.
 - Khi chạy, .NET giải nén các file cần thiết vào `%TEMP%\.net\FileCodeFinder`.
 
